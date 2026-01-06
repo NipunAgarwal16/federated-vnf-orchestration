@@ -1,0 +1,11 @@
+tensorflow==2.15.0
+tensorflow-federated==0.77.0
+numpy
+pandas
+pyyaml
+networkx
+pulp           # or mip / gurobipy if you have licenses
+kubernetes
+requests
+matplotlib
+scipy
